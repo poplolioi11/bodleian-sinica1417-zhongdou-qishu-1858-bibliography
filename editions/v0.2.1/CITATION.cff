@@ -1,0 +1,47 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the specific dataset version and verify quotations against its historical source.",
+  "type": "dataset",
+  "title": "𠸄咭唎國新出種痘奇書 / Ying ji li guo xin chu zhong dou qi shu [A new treatise on vaccination from England]: Sinica 1417 (1858), transcription dataset",
+  "version": "0.2.1",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "𠸄咭唎國新出種痘奇書",
+    "英咭唎國新出種痘奇書",
+    "Sinica 1417",
+    "Ying ji li guo xin chu zhong dou qi shu",
+    "Wilhelm Lobscheid",
+    "Hong Kong",
+    "醫學史",
+    "晚清出版",
+    "翻譯史",
+    "書目資料",
+    "Chinese medical history",
+    "Late Qing publishing",
+    "Translation history",
+    "Bibliography",
+    "新訂種痘奇法",
+    "TEI XML",
+    "疫苗史",
+    "History of vaccination",
+    "History of Medicine",
+    "Medical history of China",
+    "中國醫學史",
+    "History of public health",
+    "公共衛生史",
+    "Medical translation",
+    "醫學翻譯",
+    "Book history",
+    "書籍史"
+  ],
+  "url": "https://github.com/poplolioi11/bodleian-sinica1417-zhongdou-qishu-1858-bibliography/releases/tag/v0.2.1",
+  "abstract": "Ying ji li guo xin chu zhong dou qi shu (𠸄咭唎國新出種痘奇書; Bodleian Libraries, Oxford, Sinica 1417) is a Chinese vaccination pamphlet catalogued as an 1858 [Hong Kong] reprint edited by Wilhelm Lobscheid. It discusses the introduction and circulation of a Western vaccination practice and includes historical explanations, instrument and lesion illustrations with textual labels, and publication statements. It provides source material for research on late Qing medical publishing, medical translation, and Hong Kong printing history. This version retains an image-based initial transcription of the witness’s 14 main original printed text faces, with later library inscriptions and unattributed folded-edge fragments distinguished, in source-linked JSON, TXT, and TEI XML. AI-assisted readings and image gaps are marked; the text has not undergone full human collation or subject-specialist review. A targeted image check revises the forms of two adjacent characters on the right of image 8."
+}
